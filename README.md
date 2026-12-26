@@ -129,7 +129,16 @@ docs/               Technical documentation and self-assessment.
 
 
 - **Image orientation:** Orientation correction relies exclusively on EXIF metadata. Sideways photos without EXIF orientation information may produce poor results.
-
-- **Missed price tags:** When the tag detector fails to identify any tags (12% of the test photos), the application returns no rows for that photo.
-
 - **Small and dense print:** Text on crowded shelves can be misread. The `verified` and `confidence` fields help identify uncertain results, but they do not guarantee that a detected price is correct.
+
+  # Output Sample: 
+
+<img width="747" height="822" alt="total" src="https://github.com/user-attachments/assets/99d94361-0c29-45c1-8239-72def53d8078" />
+<img width="1587" height="177" alt="adwal" src="https://github.com/user-attachments/assets/536aa37e-820a-42f8-aa2a-590fa35726ba" />
+
+
+
+
+
+
+
