@@ -126,13 +126,7 @@ docs/               Technical documentation and self-assessment.
 
 **Licensing notice:** The detector licences may restrict commercial use and distribution. Review the applicable model and dataset licence terms before using this project outside research or evaluation.
 
-## Known Limitations
 
-- **Supported currencies:** Prices are recognized in EUR, GBP, PLN, and KRW.
-  - Decimal prices with currency symbols are supported (e.g., `5,95 €`, `£1.25`).
-  - Whole-number prices with currency symbols are supported (e.g., `129 zł`, `₩30,000`).
-  - Bare numbers without currency symbols (e.g., `146`) are rejected because shelf labels may also contain article numbers and product sizes.
-  - The original model output is retained in `price_text`.
 
 - **Image orientation:** Orientation correction relies exclusively on EXIF metadata. Sideways photos without EXIF orientation information may produce poor results.
 
