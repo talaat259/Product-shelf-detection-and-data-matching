@@ -71,13 +71,13 @@ def pick_lite_model() -> str:
 
 @lru_cache(maxsize=1)
 def load_lite():
-    if not torch.cuda.is_available():
-        raise RuntimeError("No CUDA GPU found. Check the NVIDIA driver and install CUDA PyTorch.")
+    device = "cuda:0" if torch.cuda.is_available() else "cpu"
     model_id = pick_lite_model()
-    print("Loading", model_id, "on", torch.cuda.get_device_name(0), flush=True)
+    print("Loading", model_id, "on", device if device != "cpu" else "cpu (no CUDA GPU found, will be slow)",
+          flush=True)
     # bf16, no quantization: the model is small, and bitsandbytes would only slow it down
     model = AutoModelForMultimodalLM.from_pretrained(
-        model_id, dtype=torch.bfloat16, device_map={"": 0}, use_kernels=False)
+        model_id, dtype=torch.bfloat16, device_map={"": device}, use_kernels=False)
     processor = AutoProcessor.from_pretrained(model_id)
     processor.tokenizer.padding_side = "left"  # needed to batch generation
     blank = Image.new("RGB", (64, 64))
