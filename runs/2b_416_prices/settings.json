@@ -1,0 +1,7 @@
+{
+  "LITE_MODEL": "Qwen/Qwen3-VL-2B-Instruct",
+  "PRODUCT_IMGSZ": null,
+  "PRODUCT_CONF": null,
+  "LITE_SIMILAR": null,
+  "LITE_BATCH": null
+}

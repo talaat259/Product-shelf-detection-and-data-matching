@@ -1,0 +1,5 @@
+Test_Photos.zip
+Test_Photos
+__pycache__/
+.venv/
+runs/*/chunk.log

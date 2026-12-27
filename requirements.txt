@@ -1,0 +1,21 @@
+# Python 3.14, NVIDIA GPU with a CUDA 13 driver. Install with:
+#   pip install -r requirements.txt
+--extra-index-url https://download.pytorch.org/whl/cu130
+torch==2.14.1+cu130
+torchvision==0.29.1+cu130
+# Qwen3-VL-2B (the VLM)
+transformers==5.27.1
+accelerate==1.16.0
+huggingface_hub==2.8.0
+# YOLO tag and product detectors; [cuda] brings the CUDA libraries ONNX Runtime needs on the GPU
+ultralytics==8.4.254
+onnxruntime-gpu[cuda]==1.32.0
+onnx==1.24.0  # Ultralytics checks for it when loading .onnx models
+# images and app
+numpy==2.5.5
+pillow==13.0.0
+pillow-heif==1.9.0
+streamlit==1.69.0
+pandas==3.1.2
+# scripts/sweep.py memory watchdog
+psutil==7.2.2

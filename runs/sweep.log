@@ -1,0 +1,10 @@
+14:45:47 === 2b_416: Qwen/Qwen3-VL-2B-Instruct, product size 416, 101/180 already done
+14:55:46 2b_416: chunk ok, 101->126/180, child peak 3.3 GB RAM, lowest free 4.3 GB 
+15:03:09 2b_416: chunk ok, 126->151/180, child peak 3.7 GB RAM, lowest free 4.9 GB 
+15:09:13 2b_416: chunk ok, 151->176/180, child peak 3.3 GB RAM, lowest free 5.6 GB 
+15:11:16 2b_416: chunk ok, 176->180/180, child peak 3.1 GB RAM, lowest free 5.6 GB 
+15:11:16 === 2b_416: done in 25 min
+15:11:16 === 2b_640: Qwen/Qwen3-VL-2B-Instruct, product size 640, 0/180 already done
+15:14:38 2b_640: chunk ok, 0->25/180, child peak 3.2 GB RAM, lowest free 5.2 GB 
+15:19:15 2b_640: chunk ok, 25->50/180, child peak 3.3 GB RAM, lowest free 5.3 GB 
+15:32:27 2b_640: chunk ok, 50->75/180, child peak 4.5 GB RAM, lowest free 4.2 GB 
