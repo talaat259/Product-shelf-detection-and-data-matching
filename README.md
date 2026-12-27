@@ -9,6 +9,11 @@ The application runs locally on a single NVIDIA GPU (tested on an 8 GB RTX 4060 
 
 See [docs/technical_note.md](docs/technical_note.md) for details about the architecture, implementation, and evaluation.
 
+# System Design 
+
+<img width="526" height="650" alt="image" src="https://github.com/user-attachments/assets/2e8d04b2-378b-427c-ae3f-d9bf67080cdb" />
+
+
 ## Requirements
 
 - Windows or Linux
